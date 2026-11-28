@@ -1,5 +1,13 @@
 # astrbot_plugin_bridge_server
 
+> 集成版维护入口（v1.4.0-rc.5 起）：[AstrBot Task Workspace 配套发行](https://github.com/alphabethoney/astrbot-task-workspace/tree/main/releases/v1.4.0-rc.5)。
+>
+> 本仓库保留早期独立桥接插件及历史。使用工作区集成版时，请从统一发行目录获取匹配核心、插件和 runner；本仓库的 main 不代表集成版最新组件，不要跨仓库任意混配。
+>
+> [版本与兼容基线](https://github.com/alphabethoney/astrbot-task-workspace/blob/main/releases/v1.4.0-rc.5/docs/VERSIONS.md) · [仓库职责](https://github.com/alphabethoney/astrbot-task-workspace/blob/main/releases/v1.4.0-rc.5/docs/REPOSITORIES.md)。rc.5 是预发布升级候选，真实目标环境验收要求见集成发行说明。
+
+## 早期独立实现说明
+
 在聊天里遥控远端 Windows 机器上 CLI agent 的 AstrBot 插件，服务器端那一半。
 
 ## 背景
